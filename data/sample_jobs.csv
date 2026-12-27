@@ -1,0 +1,123 @@
+job_id,title,company,city,experience_min,experience_max,salary_min_lpa,salary_max_lpa,skills,posted_date,source_platform
+1,Data Analyst,DataWorks,Hyderabad,0,2,4.0,5.4,SQL;Excel;Power BI;Python,2026-12-15,Internshala
+2,Junior Data Engineer,TechNova,Chennai,0,1,3.9,6.4,Python;SQL;ETL;MySQL,2026-12-09,Internshala
+3,Backend Developer,CloudNine,Bhubaneswar,1,3,6.2,7.2,Node.js;Express;MySQL;REST APIs,2026-11-13,Indeed
+4,Associate Software Engineer,EduLearn,Noida,0,2,3.4,5.5,Python;JavaScript;React;Node.js,2026-12-17,Indeed
+5,Junior Data Engineer,RetailIQ,Hyderabad,2,4,5.1,9.0,Python;SQL;ETL;MySQL,2026-12-10,Indeed
+6,Cloud Support Associate,FinEdge,Gurugram,1,2,5.8,6.9,AWS;Linux;Python;Networking,2026-10-11,LinkedIn
+7,Data Analyst,CloudNine,Noida,1,3,4.8,8.3,SQL;Excel;Power BI;Python,2026-11-15,LinkedIn
+8,Analytics Engineer,FinEdge,Pune,2,3,5.4,6.9,SQL;dbt;Python;Power BI,2026-11-29,Internshala
+9,Analytics Engineer,TechNova,Chennai,2,3,5.7,9.2,SQL;dbt;Python;Power BI,2026-10-05,Indeed
+10,Full Stack Developer,EduLearn,Chennai,0,1,3.8,7.6,React;Node.js;JavaScript;MongoDB,2026-12-03,Internshala
+11,Python Developer,BankNext,Gurugram,0,2,3.6,6.8,Python;SQL;REST APIs;Git,2026-12-14,Internshala
+12,Full Stack Developer,LogiTrack,Hyderabad,0,1,7.0,8.4,React;Node.js;JavaScript;MongoDB,2026-10-07,Naukri
+13,Associate Software Engineer,DataWorks,Bhubaneswar,2,3,6.2,8.5,Python;JavaScript;React;Node.js,2026-11-18,Internshala
+14,Analytics Engineer,BankNext,Gurugram,1,2,5.7,7.0,SQL;dbt;Python;Power BI,2026-11-13,Naukri
+15,Analytics Engineer,HealthSoft,Pune,1,2,4.8,8.7,SQL;dbt;Python;Power BI,2026-12-04,Naukri
+16,Analytics Engineer,BankNext,Bengaluru,2,3,3.6,6.9,SQL;dbt;Python;Power BI,2026-12-16,Indeed
+17,Python Developer,HealthSoft,Chennai,0,1,6.7,10.3,Python;SQL;REST APIs;Git,2026-10-08,LinkedIn
+18,Data Analyst,BankNext,Pune,0,2,6.3,10.2,SQL;Excel;Power BI;Python,2026-10-17,Internshala
+19,Associate Software Engineer,FinEdge,Gurugram,0,2,6.9,10.7,Python;JavaScript;React;Node.js,2026-11-21,Indeed
+20,Python Developer,EduLearn,Bengaluru,1,3,3.5,5.2,Python;SQL;REST APIs;Git,2026-12-15,LinkedIn
+21,Backend Developer,DataWorks,Bengaluru,0,1,5.8,7.0,Node.js;Express;MySQL;REST APIs,2026-11-12,Naukri
+22,Backend Developer,AI Labs India,Remote,0,2,3.9,5.3,Node.js;Express;MySQL;REST APIs,2026-11-01,Internshala
+23,Full Stack Developer,RetailIQ,Bhubaneswar,0,1,3.4,5.7,React;Node.js;JavaScript;MongoDB,2026-11-29,Naukri
+24,Data Analyst,DataWorks,Chennai,0,2,5.9,9.3,SQL;Excel;Power BI;Python,2026-10-25,LinkedIn
+25,Python Developer,DataWorks,Remote,0,2,3.7,6.1,Python;SQL;REST APIs;Git,2026-12-10,Naukri
+26,Junior Data Engineer,FinEdge,Pune,2,3,6.9,10.7,Python;SQL;ETL;MySQL,2026-11-22,Internshala
+27,Python Developer,TechNova,Bhubaneswar,0,2,6.6,8.1,Python;SQL;REST APIs;Git,2026-11-03,Internshala
+28,Analytics Engineer,TechNova,Bengaluru,1,3,3.6,5.5,SQL;dbt;Python;Power BI,2026-11-10,Naukri
+29,Junior Data Engineer,CloudNine,Bengaluru,1,3,5.0,8.6,Python;SQL;ETL;MySQL,2026-12-05,Naukri
+30,Associate Software Engineer,DataWorks,Chennai,0,1,5.7,7.4,Python;JavaScript;React;Node.js,2026-12-14,Naukri
+31,Data Analyst,EduLearn,Chennai,1,3,6.7,8.3,SQL;Excel;Power BI;Python,2026-11-03,Internshala
+32,Associate Software Engineer,DataWorks,Bengaluru,2,4,4.8,8.6,Python;JavaScript;React;Node.js,2026-11-28,Naukri
+33,Data Analyst,EduLearn,Hyderabad,1,2,5.0,6.4,SQL;Excel;Power BI;Python,2026-11-01,Indeed
+34,Analytics Engineer,AI Labs India,Bengaluru,0,2,6.3,9.4,SQL;dbt;Python;Power BI,2026-12-10,Indeed
+35,Data Analyst,BankNext,Pune,0,2,3.5,4.8,SQL;Excel;Power BI;Python,2026-11-04,Indeed
+36,Backend Developer,HealthSoft,Remote,2,4,3.8,6.7,Node.js;Express;MySQL;REST APIs,2026-11-02,Naukri
+37,Data Analyst,EduLearn,Pune,2,4,6.3,7.4,SQL;Excel;Power BI;Python,2026-11-03,LinkedIn
+38,Python Developer,CloudNine,Bengaluru,1,3,5.2,6.5,Python;SQL;REST APIs;Git,2026-11-17,LinkedIn
+39,Full Stack Developer,TechNova,Noida,0,1,4.2,7.9,React;Node.js;JavaScript;MongoDB,2026-10-27,LinkedIn
+40,Data Analyst,FinEdge,Pune,0,2,6.9,10.1,SQL;Excel;Power BI;Python,2026-10-23,Internshala
+41,Junior Data Engineer,FinEdge,Gurugram,0,2,6.1,8.3,Python;SQL;ETL;MySQL,2026-10-21,Naukri
+42,Full Stack Developer,LogiTrack,Noida,0,2,3.9,7.3,React;Node.js;JavaScript;MongoDB,2026-11-09,LinkedIn
+43,Backend Developer,DataWorks,Gurugram,0,1,4.6,6.4,Node.js;Express;MySQL;REST APIs,2026-11-14,Internshala
+44,Cloud Support Associate,AI Labs India,Gurugram,0,1,6.5,8.3,AWS;Linux;Python;Networking,2026-10-05,Naukri
+45,Full Stack Developer,DataWorks,Bhubaneswar,0,2,4.7,8.7,React;Node.js;JavaScript;MongoDB,2026-12-13,LinkedIn
+46,Analytics Engineer,BankNext,Chennai,0,2,3.0,6.8,SQL;dbt;Python;Power BI,2026-11-16,Internshala
+47,Data Analyst,DataWorks,Gurugram,2,4,5.5,8.5,SQL;Excel;Power BI;Python,2026-12-04,Indeed
+48,Full Stack Developer,FinEdge,Bhubaneswar,0,2,5.8,8.5,React;Node.js;JavaScript;MongoDB,2026-11-18,LinkedIn
+49,Analytics Engineer,AI Labs India,Noida,1,2,4.2,5.8,SQL;dbt;Python;Power BI,2026-11-29,Internshala
+50,Python Developer,CloudNine,Hyderabad,2,3,5.0,8.4,Python;SQL;REST APIs;Git,2026-11-06,Indeed
+51,Data Analyst,TechNova,Bengaluru,0,2,3.9,5.5,SQL;Excel;Power BI;Python,2026-11-01,Internshala
+52,Data Analyst,RetailIQ,Remote,1,3,6.5,9.2,SQL;Excel;Power BI;Python,2026-11-21,LinkedIn
+53,Associate Software Engineer,DataWorks,Bhubaneswar,2,3,6.6,10.2,Python;JavaScript;React;Node.js,2026-10-29,LinkedIn
+54,Python Developer,CloudNine,Remote,0,1,6.7,8.1,Python;SQL;REST APIs;Git,2026-12-07,Indeed
+55,Python Developer,CloudNine,Remote,1,3,6.3,8.9,Python;SQL;REST APIs;Git,2026-11-27,Indeed
+56,Backend Developer,FinEdge,Gurugram,2,4,6.1,8.7,Node.js;Express;MySQL;REST APIs,2026-11-26,Naukri
+57,Analytics Engineer,DataWorks,Pune,0,2,4.3,8.0,SQL;dbt;Python;Power BI,2026-10-20,LinkedIn
+58,Full Stack Developer,RetailIQ,Noida,2,3,5.8,7.0,React;Node.js;JavaScript;MongoDB,2026-12-09,Internshala
+59,Full Stack Developer,AI Labs India,Bengaluru,0,1,6.3,8.5,React;Node.js;JavaScript;MongoDB,2026-12-13,Internshala
+60,Python Developer,RetailIQ,Chennai,0,2,4.2,6.4,Python;SQL;REST APIs;Git,2026-12-02,LinkedIn
+61,Analytics Engineer,RetailIQ,Pune,1,3,3.1,5.1,SQL;dbt;Python;Power BI,2026-11-29,LinkedIn
+62,Junior Data Engineer,LogiTrack,Pune,1,2,3.3,5.6,Python;SQL;ETL;MySQL,2026-10-07,Indeed
+63,Full Stack Developer,RetailIQ,Gurugram,0,1,4.8,6.8,React;Node.js;JavaScript;MongoDB,2026-11-23,Indeed
+64,Data Analyst,EduLearn,Chennai,1,2,6.0,7.2,SQL;Excel;Power BI;Python,2026-10-09,Naukri
+65,Junior Data Engineer,FinEdge,Pune,0,1,6.4,9.3,Python;SQL;ETL;MySQL,2026-11-30,Naukri
+66,Backend Developer,AI Labs India,Hyderabad,1,3,6.1,7.6,Node.js;Express;MySQL;REST APIs,2026-10-21,Indeed
+67,Data Analyst,RetailIQ,Bhubaneswar,1,2,6.7,9.4,SQL;Excel;Power BI;Python,2026-10-26,Naukri
+68,Backend Developer,DataWorks,Bengaluru,0,2,6.4,9.2,Node.js;Express;MySQL;REST APIs,2026-11-14,Internshala
+69,Cloud Support Associate,LogiTrack,Hyderabad,0,2,3.1,5.4,AWS;Linux;Python;Networking,2026-11-25,Indeed
+70,Python Developer,HealthSoft,Remote,2,3,4.7,7.9,Python;SQL;REST APIs;Git,2026-11-29,Internshala
+71,Analytics Engineer,LogiTrack,Chennai,0,1,6.3,7.6,SQL;dbt;Python;Power BI,2026-11-29,Internshala
+72,Cloud Support Associate,FinEdge,Noida,0,2,6.4,7.9,AWS;Linux;Python;Networking,2026-11-03,Indeed
+73,Analytics Engineer,FinEdge,Hyderabad,1,3,5.2,7.7,SQL;dbt;Python;Power BI,2026-10-31,Internshala
+74,Python Developer,LogiTrack,Remote,1,2,5.8,8.7,Python;SQL;REST APIs;Git,2026-10-03,Naukri
+75,Analytics Engineer,AI Labs India,Noida,0,2,5.8,7.7,SQL;dbt;Python;Power BI,2026-11-30,Indeed
+76,Full Stack Developer,HealthSoft,Gurugram,2,4,4.4,6.8,React;Node.js;JavaScript;MongoDB,2026-10-30,Naukri
+77,Backend Developer,CloudNine,Chennai,0,1,6.0,9.9,Node.js;Express;MySQL;REST APIs,2026-10-28,Internshala
+78,Analytics Engineer,HealthSoft,Chennai,2,4,6.9,10.4,SQL;dbt;Python;Power BI,2026-11-16,LinkedIn
+79,Analytics Engineer,BankNext,Gurugram,0,1,4.1,8.0,SQL;dbt;Python;Power BI,2026-10-17,Internshala
+80,Data Analyst,CloudNine,Bengaluru,0,2,4.9,7.2,SQL;Excel;Power BI;Python,2026-11-02,Internshala
+81,Data Analyst,TechNova,Pune,0,2,5.0,7.7,SQL;Excel;Power BI;Python,2026-10-20,Indeed
+82,Data Analyst,AI Labs India,Chennai,0,1,5.2,7.4,SQL;Excel;Power BI;Python,2026-12-06,Internshala
+83,Python Developer,HealthSoft,Bengaluru,1,3,6.4,10.4,Python;SQL;REST APIs;Git,2026-12-18,Naukri
+84,Backend Developer,FinEdge,Pune,2,3,4.1,5.3,Node.js;Express;MySQL;REST APIs,2026-12-10,Naukri
+85,Associate Software Engineer,HealthSoft,Bengaluru,0,2,4.8,7.6,Python;JavaScript;React;Node.js,2026-10-30,Indeed
+86,Analytics Engineer,HealthSoft,Chennai,2,4,3.3,5.0,SQL;dbt;Python;Power BI,2026-11-24,Naukri
+87,Backend Developer,DataWorks,Bengaluru,2,3,6.6,10.1,Node.js;Express;MySQL;REST APIs,2026-10-22,Indeed
+88,Analytics Engineer,RetailIQ,Gurugram,1,2,4.9,6.8,SQL;dbt;Python;Power BI,2026-12-04,Internshala
+89,Python Developer,AI Labs India,Gurugram,0,1,6.6,9.8,Python;SQL;REST APIs;Git,2026-10-04,Naukri
+90,Backend Developer,HealthSoft,Bengaluru,2,3,7.0,10.0,Node.js;Express;MySQL;REST APIs,2026-10-23,Internshala
+91,Python Developer,LogiTrack,Hyderabad,0,1,7.0,9.3,Python;SQL;REST APIs;Git,2026-11-30,Indeed
+92,Full Stack Developer,EduLearn,Bhubaneswar,0,2,5.7,9.3,React;Node.js;JavaScript;MongoDB,2026-12-03,Indeed
+93,Full Stack Developer,EduLearn,Hyderabad,1,2,4.8,6.7,React;Node.js;JavaScript;MongoDB,2026-11-21,Naukri
+94,Python Developer,LogiTrack,Remote,1,2,3.8,5.9,Python;SQL;REST APIs;Git,2026-10-07,LinkedIn
+95,Analytics Engineer,LogiTrack,Hyderabad,1,2,6.7,9.0,SQL;dbt;Python;Power BI,2026-10-04,LinkedIn
+96,Associate Software Engineer,DataWorks,Remote,0,1,5.2,6.5,Python;JavaScript;React;Node.js,2026-10-16,LinkedIn
+97,Python Developer,LogiTrack,Remote,2,4,5.0,6.8,Python;SQL;REST APIs;Git,2026-11-01,Internshala
+98,Associate Software Engineer,CloudNine,Hyderabad,1,2,6.7,9.2,Python;JavaScript;React;Node.js,2026-11-05,Internshala
+99,Cloud Support Associate,HealthSoft,Remote,1,3,6.3,8.1,AWS;Linux;Python;Networking,2026-10-20,Internshala
+100,Python Developer,LogiTrack,Noida,0,2,5.2,7.8,Python;SQL;REST APIs;Git,2026-10-25,LinkedIn
+101,Full Stack Developer,RetailIQ,Bhubaneswar,0,2,3.2,6.4,React;Node.js;JavaScript;MongoDB,2026-10-20,Internshala
+102,Junior Data Engineer,LogiTrack,Hyderabad,0,2,6.5,10.1,Python;SQL;ETL;MySQL,2026-12-07,Internshala
+103,Junior Data Engineer,CloudNine,Hyderabad,2,3,4.6,7.6,Python;SQL;ETL;MySQL,2026-11-30,Indeed
+104,Cloud Support Associate,BankNext,Bhubaneswar,1,3,5.6,9.2,AWS;Linux;Python;Networking,2026-11-10,Internshala
+105,Junior Data Engineer,HealthSoft,Chennai,1,2,3.9,7.0,Python;SQL;ETL;MySQL,2026-10-12,Internshala
+106,Data Analyst,TechNova,Bengaluru,2,3,4.8,7.9,SQL;Excel;Power BI;Python,2026-11-11,Naukri
+107,Analytics Engineer,RetailIQ,Pune,0,2,4.7,6.4,SQL;dbt;Python;Power BI,2026-10-22,LinkedIn
+108,Data Analyst,AI Labs India,Pune,1,3,5.5,7.2,SQL;Excel;Power BI;Python,2026-10-30,Internshala
+109,Analytics Engineer,LogiTrack,Gurugram,1,3,5.7,9.4,SQL;dbt;Python;Power BI,2026-12-09,LinkedIn
+110,Data Analyst,RetailIQ,Gurugram,1,3,7.0,8.9,SQL;Excel;Power BI;Python,2026-11-28,Indeed
+111,Backend Developer,EduLearn,Gurugram,1,3,3.4,5.5,Node.js;Express;MySQL;REST APIs,2026-11-07,Naukri
+112,Full Stack Developer,TechNova,Remote,0,1,5.3,8.4,React;Node.js;JavaScript;MongoDB,2026-11-06,LinkedIn
+113,Cloud Support Associate,CloudNine,Hyderabad,0,1,5.5,8.5,AWS;Linux;Python;Networking,2026-12-20,Naukri
+114,Analytics Engineer,DataWorks,Gurugram,1,2,5.3,8.5,SQL;dbt;Python;Power BI,2026-11-11,Internshala
+115,Associate Software Engineer,EduLearn,Gurugram,0,1,6.1,9.7,Python;JavaScript;React;Node.js,2026-10-22,Indeed
+116,Python Developer,DataWorks,Pune,0,2,6.2,8.6,Python;SQL;REST APIs;Git,2026-10-29,Internshala
+117,Cloud Support Associate,LogiTrack,Noida,0,2,3.1,5.7,AWS;Linux;Python;Networking,2026-11-03,Internshala
+118,Cloud Support Associate,BankNext,Noida,0,1,4.9,7.8,AWS;Linux;Python;Networking,2026-12-18,LinkedIn
+119,Data Analyst,RetailIQ,Hyderabad,2,4,6.6,8.5,SQL;Excel;Power BI;Python,2026-10-18,Naukri
+120,Junior Data Engineer,BankNext,Pune,0,2,3.5,5.2,Python;SQL;ETL;MySQL,2026-11-19,Internshala
+1,Data Analyst,DataWorks,Hyderabad,0,2,4.0,5.4,SQL;Excel;Power BI;Python,2026-12-15,Internshala
+999,Junior Data Engineer,DataWorks, Bengaluru ,0,1,,,Python; SQL ;ETL,2026-12-20,LinkedIn
